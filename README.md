@@ -8,7 +8,7 @@ A personal collection of my ready-made neural networks, built with [PyTorch](htt
 |---|---|---|
 | Linear Regression | [`Linear_Regression.py`](Linear_Regression.py) | Available |
 | Binary Classifier (fully connected) | — | Planned |
-| Multiclass Classifier (fully connected) | — | Planned |
+| Multiclass Classifier (fully connected) | [`Multi_Class_Classifier.py`](Multi_Class_Classifier.py) | Planned |
 | Convolutional Neural Network (TinyVGG) | — | Planned |
 | EfficientNet-B0 and B2 (transfer learning) | — | Planned |
 | Vision Transformer (ViT, from scratch) | — | Planned |
