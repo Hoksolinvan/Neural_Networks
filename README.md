@@ -1,6 +1,6 @@
 # Neural Networks
 
-A personal collection of my ready-made neural networks, built with [PyTorch](https://pytorch.org/) and kept in one place so they are easy to find and reuse.
+A personal collection of my ready-made neural networks, built with [PyTorch](https://pytorch.org/) and kept in one place so they are easy to find and reuse and reference.
 
 ## Models
 
