@@ -7,7 +7,7 @@ A personal collection of my ready-made neural networks, built with [PyTorch](htt
 | Model | File | Status |
 |---|---|---|
 | Linear Regression | [`Linear_Regression.py`](Linear_Regression.py) | Available |
-| Binary Classifier (fully connected) | — | Available |
+| Binary Classifier (fully connected) | [`Binary_Classifer.py`](Binary_Classifier.py) | Available |
 | Multiclass Classifier (fully connected) | [`Multi_Class_Classifier.py`](Multi_Class_Classifier.py) | Available |
 | Convolutional Neural Network (TinyVGG) | [`CNN.py`](CNN.py) | Available |
 | EfficientNet-B0 and B2 (transfer learning) | — | Planned |
